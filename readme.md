@@ -1,4 +1,4 @@
-#  Cypress Inventory Tests
+#  Cypress Tests Practice
 
 End-to-end tests for validating inventory UI and cart functionality using [Cypress](https://www.cypress.io/).
 
@@ -7,14 +7,14 @@ End-to-end tests for validating inventory UI and cart functionality using [Cypre
 - Login flow (single-session or cached)
 - Inventory item count, name, price, and button checks
 - Add-to-cart interactions
-- Lexicographic name comparisons
-- Reusable helpers and semantic selectors
+- Lexicographic name comparisons (TBC)
+- Reusable helpers and semantic selectors (TBC)
 
 ##  Setup
 
 ```bash
-git clone https://github.com/your-username/cypress-inventory-tests.git
-cd cypress-inventory-tests
+git clone https://github.com/philchan2008/cypress-demoqa-test.git
+cd cypress-demoqa-test
 npm install
 ```
 
@@ -30,7 +30,7 @@ npx cypress run      # headless mode
 ```
 cypress/
  e2e/
-    inventory.cy.js
+    *.cy.js
  support/
     commands.js
     e2e.js
