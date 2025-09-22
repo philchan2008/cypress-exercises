@@ -1,0 +1,6 @@
+{
+    "noLogin": "Epic sadface: Username is required",
+    "noPassword": "Epic sadface: Password is required",
+    "wrongPassword": "Epic sadface: Username and password do not match any user in this service",
+    "userNotMatched": "Epic sadface: Username and password do not match any user in this service"
+}
